@@ -1,0 +1,1133 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "student@lko.univ.in",
+      "password": "student123",
+      "name": "Shreshi Singh",
+      "role": "student",
+      "department": "CS"
+    },
+    {
+      "id": 2,
+      "email": "rita@lko.univ.in",
+      "password": "student123",
+      "name": "Rita Singh",
+      "role": "student",
+      "department": "CS"
+    },
+    {
+      "id": 3,
+      "email": "teacher@lko.univ.in",
+      "password": "teacher123",
+      "name": "Pradeep Sir",
+      "role": "teacher",
+      "department": "CS"
+    },
+    {
+      "id": 4,
+      "email": "admin@lko.univ.in",
+      "password": "admin123",
+      "name": "Admin User",
+      "role": "admin",
+      "department": "CS"
+    },
+    {
+      "id": 5,
+      "email": "ankit@lko.univ.in",
+      "password": "student123",
+      "name": "Ankit Gupta",
+      "role": "student",
+      "department": "CS"
+    },
+    {
+      "id": 6,
+      "email": "priya@lko.univ.in",
+      "password": "student123",
+      "name": "Priya Mishra",
+      "role": "student",
+      "department": "CS"
+    },
+    {
+      "id": 7,
+      "email": "kumar@lko.univ.in",
+      "password": "teacher123",
+      "name": "Dr. Kumar",
+      "role": "teacher",
+      "department": "CS"
+    }
+  ],
+  "assignments": [
+    {
+      "id": 1,
+      "title": "Implement Linked List Data Structure",
+      "subject": "CSE201: Data Structures",
+      "due_date": "2026-05-10",
+      "created_by": 3,
+      "description": "Create a complete linked list implementation in C++ with insert, delete, and search operations"
+    },
+    {
+      "id": 2,
+      "title": "Database Design Project",
+      "subject": "CSE301: Database Systems",
+      "due_date": "2026-05-15",
+      "created_by": 3,
+      "description": "Design ER diagram for Library Management System with at least 5 entities"
+    },
+    {
+      "id": 3,
+      "title": "Algorithm Analysis Assignment",
+      "subject": "CSE202: Algorithms",
+      "due_date": "2026-05-08",
+      "created_by": 3,
+      "description": "Analyze time complexity of sorting algorithms: Quick Sort, Merge Sort, and Heap Sort"
+    },
+    {
+      "id": 4,
+      "title": "OS Process Scheduling Simulation",
+      "subject": "CSE302: Operating Systems",
+      "due_date": "2026-05-12",
+      "created_by": 7,
+      "description": "Simulate FCFS, SJF, and Round Robin scheduling using Python or C"
+    },
+    {
+      "id": 5,
+      "title": "TCP/IP Socket Programming",
+      "subject": "CSE303: Computer Networks",
+      "due_date": "2026-05-18",
+      "created_by": 7,
+      "description": "Build a simple client-server chat application using TCP sockets in Python"
+    },
+    {
+      "id": 6,
+      "title": "Discrete Math Proof Writing",
+      "subject": "MTH110: Discrete Mathematics",
+      "due_date": "2026-05-06",
+      "created_by": 3,
+      "description": "Write formal proofs for 5 theorems from Chapter 6 using mathematical induction"
+    },
+    {
+      "id": 7,
+      "title": "Binary Tree Traversal Lab",
+      "subject": "CSE201: Data Structures",
+      "due_date": "2026-05-20",
+      "created_by": 3,
+      "description": "Implement BFS and DFS traversals on a binary tree with visualization"
+    },
+    {
+      "id": 8,
+      "title": "SQL Query Optimization",
+      "subject": "CSE301: Database Systems",
+      "due_date": "2026-05-22",
+      "created_by": 3,
+      "description": "Optimize 10 slow queries using indexing, joins, and explain plans"
+    },
+    {
+      "id": 9,
+      "title": "Cloud Computing Report",
+      "subject": "CSE401: Cloud Computing",
+      "due_date": "2026-05-25",
+      "created_by": 7,
+      "description": "Write a comparative analysis of AWS, Azure, and GCP services"
+    }
+  ],
+  "materials": [
+    {
+      "id": 1,
+      "title": "Data Structures - Complete Notes",
+      "subject": "CSE201",
+      "uploaded_by": 3,
+      "upload_date": "2026-03-01",
+      "filename": "database.pdf"
+    },
+    {
+      "id": 2,
+      "title": "Database Systems - ER Modeling",
+      "subject": "CSE301",
+      "uploaded_by": 3,
+      "upload_date": "2026-03-05",
+      "filename": "database.pdf"
+    },
+    {
+      "id": 3,
+      "title": "Algorithms - Sorting Techniques",
+      "subject": "CSE202",
+      "uploaded_by": 3,
+      "upload_date": "2026-03-08",
+      "filename": "database.pdf"
+    },
+    {
+      "id": 4,
+      "title": "Operating Systems - Process Scheduling",
+      "subject": "CSE302",
+      "uploaded_by": 7,
+      "upload_date": "2026-03-10",
+      "filename": "database.pdf"
+    },
+    {
+      "id": 5,
+      "title": "Computer Networks - TCP/IP Protocol",
+      "subject": "CSE303",
+      "uploaded_by": 7,
+      "upload_date": "2026-03-12",
+      "filename": "database.pdf"
+    },
+    {
+      "id": 6,
+      "title": "Discrete Mathematics - Graph Theory",
+      "subject": "MTH110",
+      "uploaded_by": 3,
+      "upload_date": "2026-03-15",
+      "filename": "database.pdf"
+    },
+    {
+      "id": 7,
+      "title": "Advanced Algorithms - Dynamic Programming",
+      "subject": "CSE202",
+      "uploaded_by": 3,
+      "upload_date": "2026-03-18",
+      "filename": "database.pdf"
+    },
+    {
+      "id": 8,
+      "title": "DBMS - Normalization Forms (1NF to BCNF)",
+      "subject": "CSE301",
+      "uploaded_by": 3,
+      "upload_date": "2026-03-22",
+      "filename": "database.pdf"
+    },
+    {
+      "id": 9,
+      "title": "OS - Memory Management & Paging",
+      "subject": "CSE302",
+      "uploaded_by": 7,
+      "upload_date": "2026-03-25",
+      "filename": "database.pdf"
+    },
+    {
+      "id": 10,
+      "title": "CN - OSI Model Reference Notes",
+      "subject": "CSE303",
+      "uploaded_by": 7,
+      "upload_date": "2026-03-28",
+      "filename": "database.pdf"
+    },
+    {
+      "id": 11,
+      "title": "Data Structures - Trees & Graphs",
+      "subject": "CSE201",
+      "uploaded_by": 3,
+      "upload_date": "2026-04-02",
+      "filename": "database.pdf"
+    },
+    {
+      "id": 12,
+      "title": "Cloud Computing - Introduction to AWS",
+      "subject": "CSE401",
+      "uploaded_by": 7,
+      "upload_date": "2026-04-05",
+      "filename": "database.pdf"
+    },
+    {
+      "id": 13,
+      "title": "Algorithms - Greedy Algorithms",
+      "subject": "CSE202",
+      "uploaded_by": 3,
+      "upload_date": "2026-04-10",
+      "filename": "database.pdf"
+    },
+    {
+      "id": 14,
+      "title": "Discrete Math - Combinatorics Solved Problems",
+      "subject": "MTH110",
+      "uploaded_by": 3,
+      "upload_date": "2026-04-15",
+      "filename": "database.pdf"
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "sender": "Shreshi Singh",
+      "message": "Anyone understood Question 3 from the assignment?",
+      "time": "09:02",
+      "role": "student"
+    },
+    {
+      "id": 2,
+      "sender": "Pradeep Sir",
+      "message": "We can discuss it after class. Please come to my office.",
+      "time": "09:05",
+      "role": "teacher"
+    },
+    {
+      "id": 3,
+      "sender": "Rita Singh",
+      "message": "When is the next lab session scheduled?",
+      "time": "09:30",
+      "role": "student"
+    },
+    {
+      "id": 4,
+      "sender": "Ankit Gupta",
+      "message": "Can someone share the DS notes from last Monday?",
+      "time": "10:15",
+      "role": "student"
+    },
+    {
+      "id": 5,
+      "sender": "Priya Mishra",
+      "message": "I uploaded them in Study Materials section already!",
+      "time": "10:20",
+      "role": "student"
+    },
+    {
+      "id": 6,
+      "sender": "Dr. Kumar",
+      "message": "Reminder: Algorithms assignment is due this Friday. No extensions.",
+      "time": "11:00",
+      "role": "teacher"
+    },
+    {
+      "id": 7,
+      "sender": "Shreshi Singh",
+      "message": "Sir, will the midterm cover Dynamic Programming?",
+      "time": "11:15",
+      "role": "student"
+    },
+    {
+      "id": 8,
+      "sender": "Dr. Kumar",
+      "message": "Yes, DP and Greedy both. Focus on problem-solving approach.",
+      "time": "11:18",
+      "role": "teacher"
+    },
+    {
+      "id": 9,
+      "sender": "Rita Singh",
+      "message": "Thanks sir! Also, is the lab test next week confirmed?",
+      "time": "11:25",
+      "role": "student"
+    },
+    {
+      "id": 10,
+      "sender": "Pradeep Sir",
+      "message": "Yes, lab test is confirmed for Tuesday. Practice linked list and tree operations.",
+      "time": "11:30",
+      "role": "teacher"
+    },
+    {
+      "id": 11,
+      "sender": "Ankit Gupta",
+      "message": "Hey anyone have cloud computing notes?",
+      "time": "14:30",
+      "role": "student"
+    },
+    {
+      "id": 12,
+      "sender": "Priya Mishra",
+      "message": "Check study materials, Dr. Kumar uploaded AWS intro notes.",
+      "time": "14:35",
+      "role": "student"
+    },
+    {
+      "id": 13,
+      "sender": "Shreshi Singh",
+      "message": "Group study for OS exam at library tomorrow 4 PM?",
+      "time": "16:00",
+      "role": "student"
+    },
+    {
+      "id": 14,
+      "sender": "Ankit Gupta",
+      "message": "Count me in! I need help with paging concepts.",
+      "time": "16:05",
+      "role": "student"
+    },
+    {
+      "id": 15,
+      "sender": "Rita Singh",
+      "message": "I'll be there too. Let's cover deadlocks as well.",
+      "time": "16:10",
+      "role": "student"
+    },
+    {
+      "id": 16,
+      "sender": "Shreshi Singh",
+      "message": "yes please",
+      "time": "18:56",
+      "role": "student"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "title": "Assignment deadline extended",
+      "message": "Database Design Project deadline extended to May 15",
+      "time": "2h ago",
+      "read": false
+    },
+    {
+      "id": 2,
+      "title": "New study material uploaded",
+      "message": "Discrete Math - Combinatorics Solved Problems now available",
+      "time": "5h ago",
+      "read": false
+    },
+    {
+      "id": 3,
+      "title": "Lab session cancelled",
+      "message": "CSE201 Lab scheduled for tomorrow is cancelled",
+      "time": "1d ago",
+      "read": false
+    },
+    {
+      "id": 4,
+      "title": "Exam schedule published",
+      "message": "End semester exam schedule has been posted in Academic Planning",
+      "time": "1d ago",
+      "read": false
+    },
+    {
+      "id": 5,
+      "title": "New assignment posted",
+      "message": "Cloud Computing Report has been assigned - due May 25",
+      "time": "2d ago",
+      "read": true
+    },
+    {
+      "id": 6,
+      "title": "Marks updated",
+      "message": "CSE201 Midterm marks have been uploaded",
+      "time": "3d ago",
+      "read": true
+    },
+    {
+      "id": 7,
+      "title": "Attendance warning",
+      "message": "Your CSE302 attendance is below 75%. Please attend remaining classes.",
+      "time": "4d ago",
+      "read": true
+    },
+    {
+      "id": 8,
+      "title": "Extra class scheduled",
+      "message": "Doubt session for Algorithms on Saturday 11 AM in CS-101",
+      "time": "5d ago",
+      "read": true
+    }
+  ],
+  "timetable": {
+    "Monday": [
+      {
+        "time": "09:00-10:00",
+        "subject": "CSE201: Data Structures",
+        "room": "CS-101",
+        "teacher": "Pradeep Sir"
+      },
+      {
+        "time": "10:00-11:00",
+        "subject": "CSE202: Algorithms",
+        "room": "CS-102",
+        "teacher": "Dr. Kumar"
+      },
+      {
+        "time": "11:00-12:00",
+        "subject": "MTH110: Discrete Mathematics",
+        "room": "MATH-201",
+        "teacher": "Dr. Verma"
+      },
+      {
+        "time": "14:00-15:00",
+        "subject": "CSE301: Database Systems",
+        "room": "CS-103",
+        "teacher": "Dr. Patel"
+      }
+    ],
+    "Tuesday": [
+      {
+        "time": "09:00-11:00",
+        "subject": "CSE201 Lab: Data Structures",
+        "room": "CS-Lab-A",
+        "teacher": "Pradeep Sir"
+      },
+      {
+        "time": "11:00-12:00",
+        "subject": "CSE303: Computer Networks",
+        "room": "CS-101",
+        "teacher": "Dr. Sharma"
+      },
+      {
+        "time": "14:00-15:00",
+        "subject": "CSE301: Database Systems",
+        "room": "CS-103",
+        "teacher": "Dr. Patel"
+      }
+    ],
+    "Wednesday": [
+      {
+        "time": "09:00-10:00",
+        "subject": "CSE201: Data Structures",
+        "room": "CS-101",
+        "teacher": "Pradeep Sir"
+      },
+      {
+        "time": "10:00-11:00",
+        "subject": "CSE202: Algorithms",
+        "room": "CS-102",
+        "teacher": "Dr. Kumar"
+      },
+      {
+        "time": "11:00-12:00",
+        "subject": "MTH110: Discrete Mathematics",
+        "room": "MATH-201",
+        "teacher": "Dr. Verma"
+      },
+      {
+        "time": "14:00-16:00",
+        "subject": "CSE302 Lab: Operating Systems",
+        "room": "CS-Lab-B",
+        "teacher": "Dr. Singh"
+      }
+    ],
+    "Thursday": [
+      {
+        "time": "09:00-10:00",
+        "subject": "CSE201: Data Structures",
+        "room": "CS-101",
+        "teacher": "Pradeep Sir"
+      },
+      {
+        "time": "10:00-11:00",
+        "subject": "CSE303: Computer Networks",
+        "room": "CS-101",
+        "teacher": "Dr. Sharma"
+      },
+      {
+        "time": "11:00-12:00",
+        "subject": "CSE301: Database Systems",
+        "room": "CS-103",
+        "teacher": "Dr. Patel"
+      },
+      {
+        "time": "14:00-15:00",
+        "subject": "CSE401: Cloud Computing",
+        "room": "CS-104",
+        "teacher": "Dr. Kumar"
+      }
+    ],
+    "Friday": [
+      {
+        "time": "09:00-11:00",
+        "subject": "CSE301 Lab: Database Systems",
+        "room": "CS-Lab-A",
+        "teacher": "Dr. Patel"
+      },
+      {
+        "time": "11:00-12:00",
+        "subject": "CSE302: Operating Systems",
+        "room": "CS-104",
+        "teacher": "Dr. Singh"
+      },
+      {
+        "time": "14:00-15:00",
+        "subject": "CSE202: Algorithms",
+        "room": "CS-102",
+        "teacher": "Dr. Kumar"
+      }
+    ],
+    "Saturday": [
+      {
+        "time": "10:00-12:00",
+        "subject": "CSE303 Lab: Computer Networks",
+        "room": "CS-Lab-B",
+        "teacher": "Dr. Sharma"
+      }
+    ]
+  },
+  "exams": [
+    {
+      "id": 1,
+      "title": "End Semester - Data Structures",
+      "subject": "CSE201",
+      "date": "2026-06-01",
+      "time": "10:00",
+      "venue": "Exam Hall A",
+      "created_by": 3
+    },
+    {
+      "id": 2,
+      "title": "End Semester - Algorithms",
+      "subject": "CSE202",
+      "date": "2026-06-04",
+      "time": "10:00",
+      "venue": "Exam Hall A",
+      "created_by": 3
+    },
+    {
+      "id": 3,
+      "title": "End Semester - Database Systems",
+      "subject": "CSE301",
+      "date": "2026-06-07",
+      "time": "14:00",
+      "venue": "Exam Hall B",
+      "created_by": 3
+    },
+    {
+      "id": 4,
+      "title": "End Semester - Operating Systems",
+      "subject": "CSE302",
+      "date": "2026-06-10",
+      "time": "10:00",
+      "venue": "Exam Hall A",
+      "created_by": 7
+    },
+    {
+      "id": 5,
+      "title": "End Semester - Computer Networks",
+      "subject": "CSE303",
+      "date": "2026-06-13",
+      "time": "14:00",
+      "venue": "Exam Hall B",
+      "created_by": 7
+    },
+    {
+      "id": 6,
+      "title": "End Semester - Discrete Mathematics",
+      "subject": "MTH110",
+      "date": "2026-06-16",
+      "time": "10:00",
+      "venue": "MATH Hall",
+      "created_by": 3
+    },
+    {
+      "id": 7,
+      "title": "Practical/Viva - Data Structures Lab",
+      "subject": "CSE201",
+      "date": "2026-05-28",
+      "time": "09:00",
+      "venue": "CS-Lab-A",
+      "created_by": 3
+    },
+    {
+      "id": 8,
+      "title": "Practical/Viva - Database Lab",
+      "subject": "CSE301",
+      "date": "2026-05-29",
+      "time": "09:00",
+      "venue": "CS-Lab-A",
+      "created_by": 3
+    }
+  ],
+  "notices": [
+    {
+      "id": 1,
+      "title": "End Semester Exam Schedule Released",
+      "message": "The end semester examination schedule for June 2026 has been published. Students are advised to check and prepare accordingly.",
+      "date": "2026-04-25",
+      "created_by": 4
+    },
+    {
+      "id": 2,
+      "title": "Project Submission Format",
+      "message": "All project submissions must include PDF report + source code zip. Late submissions will lose 10% marks per day.",
+      "date": "2026-04-22",
+      "created_by": 3
+    },
+    {
+      "id": 3,
+      "title": "Minimum 75% Attendance Required",
+      "message": "Students with attendance below 75% in any subject will not be allowed to sit for the end semester exam. Check your attendance in Academic Tracking.",
+      "date": "2026-04-20",
+      "created_by": 4
+    },
+    {
+      "id": 4,
+      "title": "Extra Doubt Session - Algorithms",
+      "message": "An extra doubt clearing session for CSE202 Algorithms will be held on Saturday 11:00 AM in CS-101.",
+      "date": "2026-04-18",
+      "created_by": 7
+    },
+    {
+      "id": 5,
+      "title": "Library Hours Extended",
+      "message": "During exam preparation period (May-June), the central library will remain open from 8 AM to 10 PM.",
+      "date": "2026-04-15",
+      "created_by": 4
+    },
+    {
+      "id": 6,
+      "title": "Internship Opportunities",
+      "message": "TCS and Infosys campus placement drives scheduled for July. Interested students register at placement cell by May 30.",
+      "date": "2026-04-12",
+      "created_by": 4
+    }
+  ],
+  "assignment_status": {
+    "1": {
+      "1": "pending",
+      "2": "pending",
+      "3": "completed",
+      "4": "completed",
+      "5": "pending",
+      "6": "completed",
+      "7": "pending",
+      "8": "pending",
+      "9": "pending"
+    },
+    "2": {
+      "1": "pending",
+      "2": "completed",
+      "3": "pending",
+      "4": "completed",
+      "5": "pending",
+      "6": "pending",
+      "7": "pending",
+      "8": "completed",
+      "9": "pending"
+    },
+    "5": {
+      "1": "completed",
+      "2": "completed",
+      "3": "completed",
+      "4": "pending",
+      "5": "completed",
+      "6": "pending",
+      "7": "pending",
+      "8": "pending",
+      "9": "pending"
+    },
+    "6": {
+      "1": "pending",
+      "2": "pending",
+      "3": "completed",
+      "4": "completed",
+      "5": "pending",
+      "6": "completed",
+      "7": "completed",
+      "8": "pending",
+      "9": "pending"
+    }
+  },
+  "attendance": {
+    "1": {
+      "CSE201": {
+        "attended": 34,
+        "total": 40
+      },
+      "CSE202": {
+        "attended": 28,
+        "total": 36
+      },
+      "CSE301": {
+        "attended": 22,
+        "total": 28
+      },
+      "CSE302": {
+        "attended": 18,
+        "total": 26
+      },
+      "CSE303": {
+        "attended": 20,
+        "total": 24
+      },
+      "MTH110": {
+        "attended": 30,
+        "total": 38
+      }
+    },
+    "2": {
+      "CSE201": {
+        "attended": 31,
+        "total": 40
+      },
+      "CSE202": {
+        "attended": 26,
+        "total": 36
+      },
+      "CSE301": {
+        "attended": 25,
+        "total": 28
+      },
+      "CSE303": {
+        "attended": 20,
+        "total": 24
+      },
+      "MTH110": {
+        "attended": 33,
+        "total": 38
+      }
+    },
+    "5": {
+      "CSE201": {
+        "attended": 38,
+        "total": 40
+      },
+      "CSE202": {
+        "attended": 33,
+        "total": 36
+      },
+      "CSE301": {
+        "attended": 26,
+        "total": 28
+      },
+      "CSE302": {
+        "attended": 24,
+        "total": 26
+      },
+      "CSE303": {
+        "attended": 22,
+        "total": 24
+      },
+      "MTH110": {
+        "attended": 36,
+        "total": 38
+      }
+    },
+    "6": {
+      "CSE201": {
+        "attended": 29,
+        "total": 40
+      },
+      "CSE202": {
+        "attended": 30,
+        "total": 36
+      },
+      "CSE301": {
+        "attended": 19,
+        "total": 28
+      },
+      "CSE302": {
+        "attended": 22,
+        "total": 26
+      },
+      "MTH110": {
+        "attended": 28,
+        "total": 38
+      }
+    }
+  },
+  "marks": {
+    "1": {
+      "CSE201": [
+        {
+          "assessment": "Quiz 1",
+          "score": 8,
+          "max": 10,
+          "date": "2026-03-10"
+        },
+        {
+          "assessment": "Quiz 2",
+          "score": 9,
+          "max": 10,
+          "date": "2026-03-24"
+        },
+        {
+          "assessment": "Assignment Eval",
+          "score": 18,
+          "max": 20,
+          "date": "2026-04-02"
+        },
+        {
+          "assessment": "Midterm",
+          "score": 42,
+          "max": 50,
+          "date": "2026-04-15"
+        }
+      ],
+      "CSE202": [
+        {
+          "assessment": "Quiz 1",
+          "score": 7,
+          "max": 10,
+          "date": "2026-03-12"
+        },
+        {
+          "assessment": "Lab Test",
+          "score": 17,
+          "max": 20,
+          "date": "2026-03-28"
+        },
+        {
+          "assessment": "Midterm",
+          "score": 39,
+          "max": 50,
+          "date": "2026-04-18"
+        }
+      ],
+      "CSE301": [
+        {
+          "assessment": "Quiz 1",
+          "score": 9,
+          "max": 10,
+          "date": "2026-03-15"
+        },
+        {
+          "assessment": "Lab Eval",
+          "score": 16,
+          "max": 20,
+          "date": "2026-04-01"
+        },
+        {
+          "assessment": "Midterm",
+          "score": 40,
+          "max": 50,
+          "date": "2026-04-20"
+        }
+      ],
+      "CSE302": [
+        {
+          "assessment": "Quiz 1",
+          "score": 6,
+          "max": 10,
+          "date": "2026-03-18"
+        },
+        {
+          "assessment": "Midterm",
+          "score": 35,
+          "max": 50,
+          "date": "2026-04-22"
+        }
+      ],
+      "MTH110": [
+        {
+          "assessment": "Class Test",
+          "score": 16,
+          "max": 20,
+          "date": "2026-03-20"
+        },
+        {
+          "assessment": "Midterm",
+          "score": 41,
+          "max": 50,
+          "date": "2026-04-16"
+        }
+      ]
+    },
+    "2": {
+      "CSE201": [
+        {
+          "assessment": "Quiz 1",
+          "score": 7,
+          "max": 10,
+          "date": "2026-03-10"
+        },
+        {
+          "assessment": "Midterm",
+          "score": 38,
+          "max": 50,
+          "date": "2026-04-15"
+        }
+      ],
+      "CSE303": [
+        {
+          "assessment": "Unit Test",
+          "score": 35,
+          "max": 50,
+          "date": "2026-03-18"
+        },
+        {
+          "assessment": "Assignment Eval",
+          "score": 19,
+          "max": 20,
+          "date": "2026-04-03"
+        }
+      ],
+      "MTH110": [
+        {
+          "assessment": "Class Test",
+          "score": 18,
+          "max": 20,
+          "date": "2026-03-20"
+        }
+      ]
+    },
+    "5": {
+      "CSE201": [
+        {
+          "assessment": "Quiz 1",
+          "score": 10,
+          "max": 10,
+          "date": "2026-03-10"
+        },
+        {
+          "assessment": "Quiz 2",
+          "score": 9,
+          "max": 10,
+          "date": "2026-03-24"
+        },
+        {
+          "assessment": "Assignment Eval",
+          "score": 19,
+          "max": 20,
+          "date": "2026-04-02"
+        },
+        {
+          "assessment": "Midterm",
+          "score": 47,
+          "max": 50,
+          "date": "2026-04-15"
+        }
+      ],
+      "CSE202": [
+        {
+          "assessment": "Quiz 1",
+          "score": 9,
+          "max": 10,
+          "date": "2026-03-12"
+        },
+        {
+          "assessment": "Lab Test",
+          "score": 19,
+          "max": 20,
+          "date": "2026-03-28"
+        },
+        {
+          "assessment": "Midterm",
+          "score": 45,
+          "max": 50,
+          "date": "2026-04-18"
+        }
+      ],
+      "MTH110": [
+        {
+          "assessment": "Class Test",
+          "score": 19,
+          "max": 20,
+          "date": "2026-03-20"
+        },
+        {
+          "assessment": "Midterm",
+          "score": 46,
+          "max": 50,
+          "date": "2026-04-16"
+        }
+      ]
+    },
+    "6": {
+      "CSE201": [
+        {
+          "assessment": "Quiz 1",
+          "score": 6,
+          "max": 10,
+          "date": "2026-03-10"
+        },
+        {
+          "assessment": "Midterm",
+          "score": 32,
+          "max": 50,
+          "date": "2026-04-15"
+        }
+      ],
+      "CSE202": [
+        {
+          "assessment": "Quiz 1",
+          "score": 8,
+          "max": 10,
+          "date": "2026-03-12"
+        },
+        {
+          "assessment": "Midterm",
+          "score": 36,
+          "max": 50,
+          "date": "2026-04-18"
+        }
+      ],
+      "CSE302": [
+        {
+          "assessment": "Quiz 1",
+          "score": 7,
+          "max": 10,
+          "date": "2026-03-18"
+        },
+        {
+          "assessment": "Midterm",
+          "score": 33,
+          "max": 50,
+          "date": "2026-04-22"
+        }
+      ]
+    }
+  },
+  "results": {
+    "1": [
+      {
+        "semester": "Sem 1 (2024)",
+        "sgpa": 8.12,
+        "cgpa": 8.12
+      },
+      {
+        "semester": "Sem 2 (2025)",
+        "sgpa": 8.35,
+        "cgpa": 8.24
+      },
+      {
+        "semester": "Sem 3 (2025)",
+        "sgpa": 8.47,
+        "cgpa": 8.31
+      },
+      {
+        "semester": "Sem 4 (2026)",
+        "sgpa": 8.6,
+        "cgpa": 8.39
+      }
+    ],
+    "2": [
+      {
+        "semester": "Sem 1 (2024)",
+        "sgpa": 7.88,
+        "cgpa": 7.88
+      },
+      {
+        "semester": "Sem 2 (2025)",
+        "sgpa": 8.04,
+        "cgpa": 7.96
+      },
+      {
+        "semester": "Sem 3 (2025)",
+        "sgpa": 7.92,
+        "cgpa": 7.95
+      }
+    ],
+    "5": [
+      {
+        "semester": "Sem 1 (2024)",
+        "sgpa": 9.1,
+        "cgpa": 9.1
+      },
+      {
+        "semester": "Sem 2 (2025)",
+        "sgpa": 9.25,
+        "cgpa": 9.18
+      },
+      {
+        "semester": "Sem 3 (2025)",
+        "sgpa": 9.4,
+        "cgpa": 9.25
+      },
+      {
+        "semester": "Sem 4 (2026)",
+        "sgpa": 9.52,
+        "cgpa": 9.32
+      }
+    ],
+    "6": [
+      {
+        "semester": "Sem 1 (2024)",
+        "sgpa": 7.5,
+        "cgpa": 7.5
+      },
+      {
+        "semester": "Sem 2 (2025)",
+        "sgpa": 7.72,
+        "cgpa": 7.61
+      },
+      {
+        "semester": "Sem 3 (2025)",
+        "sgpa": 7.85,
+        "cgpa": 7.69
+      }
+    ]
+  },
+  "todos": {}
+}
